@@ -1,0 +1,27 @@
+schema_version = "1.0.0"
+
+id = "editpoly_modifier"
+version = "1.0.0"
+name = "EditPoly Modifier (3ds Max Style)"
+tagline = "3ds Max-style EditPoly modifier with sub-object levels, line extrude, and line loft"
+maintainer = "EditPoly Team"
+type = "add-on"
+
+# Supported Blender versions
+blender_version_min = "4.2.0"
+
+# License (GPL required for Blender addons, allows commercial distribution)
+license = ["SPDX:GPL-2.0-or-later"]
+
+# Category for the extensions browser
+category = "Mesh"
+
+# Tags for discoverability
+tags = ["Modeling", "Mesh", "Edit"]
+
+# No external dependencies - pure Python addon
+# [permissions]
+# No special permissions needed
+
+# Wheels (none - pure Python)
+# wheels = []
